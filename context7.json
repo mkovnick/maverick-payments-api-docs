@@ -1,0 +1,18 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Maverick Payments API",
+  "description": "Payment gateway REST API for card payments, tokenization, customer vault, ACH, 3D Secure, hosted fields, and transaction reporting",
+  "excludeFiles": [
+    "postman-collection.json"
+  ],
+  "rules": [
+    "Always use Bearer Token authentication in the Authorization header",
+    "All API requests must be made over HTTPS",
+    "Include terminal.id in all payment requests",
+    "Use card.save=Yes during sale/auth to auto-tokenize cards",
+    "Use POST /payment/generate-token for standalone tokenization",
+    "Use Hosted Fields for PCI-compliant client-side card entry",
+    "Sandbox base URL: https://sandbox-gateway.maverickpayments.com",
+    "Production base URL: https://gateway.maverickpayments.com"
+  ]
+}
