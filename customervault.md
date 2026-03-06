@@ -287,7 +287,6 @@ When a specific customer in the vault has transactional history, that customer c
 **NOTE** We allow a customer to be returned to active status from archived.
 
 
-
 **Response: Archive** (Status 200)
 
 ```
@@ -306,7 +305,6 @@ If a specific customer in the vault has no transactional history your can delete
 
 > 
 **IMPORTANT** You cannot restore a deleted customer. If you are unsure of future use we suggest archiving the customer.
-
 
 
 **Response: Delete** (Status 200)
@@ -556,7 +554,6 @@ If a specific payment card record is present in the transactional history of a c
 **NOTE** We allow a customer's payment card record to be returned to active status from archived - use our **Unarchive** endpoint.
 
 
-
 **Response: Archive a payment card** (Status 200)
 
 ```
@@ -572,7 +569,6 @@ If a specific payment card record is present in the transactional history of a c
 `PUT https://dashboard.maverickpayments.com/api/customer-vault/<customerId>/card/<id>/unarchive`
 
 If you want to return an archived card to an active status use the following:
-
 
 
 **Response: Unarchive a payment card** (Status 200)
@@ -593,7 +589,6 @@ If a specific payment card is not present in the transactional history of a cust
 
 > 
 **IMPORTANT** You cannot restore a deleted payment card record.
-
 
 
 **Response: Unarchive a payment card** (Status 200)

@@ -91,11 +91,13 @@ After you have your AccessToken you can start integrating the hosted fields form
 
 You need some HTML elements that will act as containers in which the separate hosted fields will be rendered. Here's an example structure:  
 
+```html
 <div id="card-number"></div>
 <div id="card-expiration"></div>
 <div id="card-cvv"></div>
 <div id="card-holder-name"></div>
 <div id="submit-button"></div>
+```
 
 ### Step 3: Set the AccessToken and Configure the rest of the form
 
@@ -236,14 +238,18 @@ Whenever an input is considered invalid we will add `invalid` className to the c
 ##### Automatically Detecting your CSS
 If you don't want to provide the CSS Manually, we can detect it automatically for you. In order for this to work you need to provide us the input's HTML with already applied styles/classes and use `useTargetStyle` flag inside the field config. E.g:
 
+```html
 <div id="card-number">
+```
   <input type="text" class="form-control my-input-class" id="card-number-input">
 </div>
+```html
 <div id="card-expiration"></div>
 <div id="card-cvv"></div>
 <div id="card-holder-name"></div>
 <div id="submit-button"></div>
 <script>
+```
   HostedFields.setToken(AccessToken);
   const form = HostedFields.create({
     token: 'YOUR-ACCESS-TOKEN',

@@ -2278,7 +2278,6 @@ You can utilize this endpoint to mass add, update or delete principal informatio
 Delete Principal with `id` 741 for Boarding Application 607.
 
 
-
 **Response: Delete Principal** (Status 200)
 
 ```json
@@ -3569,7 +3568,6 @@ In this example, we will update the `about.id` for document with `id`1916
 `DELETE https://dashboard.maverickpayments.com/api/boarding-application/607/document/1916`
 
 In this example, we will delete document with `id`1916
-
 
 
 **Response: Delete a single document** (Status 200)
@@ -8811,7 +8809,6 @@ You need to separate the larger file into smaller chunks/parts no bigger than 16
 **IMPORTANT** The upload process remains in pending status until all the chunks have been uploaded. At the end if we detect that the checksum is not the same as the initialized we will return an error: The provided hash at the beginning does not match the hash of the uploaded file.
 
 
-
 **Response: Upload Request 1/2** (Status 200)
 
 ```json
@@ -8835,7 +8832,6 @@ You need to separate the larger file into smaller chunks/parts no bigger than 16
 
 > 
 **IMPORTANT** The upload process remains in pending status until all the chunks have been uploaded. At the end if we detect that the checksum is not the same as the initialized we will return an error: The provided hash at the beginning does not match the hash of the uploaded file.
-
 
 
 **Response: Upload Request 1/2** (Status 200)

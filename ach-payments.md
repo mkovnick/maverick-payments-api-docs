@@ -825,7 +825,6 @@ Customers Object
 `GET https://dashboard.maverickpayments.com/api/ach/customer`
 
 
-
 **Response: List Customers** (Status 200)
 
 ```
@@ -1075,7 +1074,6 @@ Account Object
 ### GET List Customer Accounts
 
 `GET https://dashboard.maverickpayments.com/api/ach/customer74/account`
-
 
 
 **Response: List Customer Accounts** (Status 200)
